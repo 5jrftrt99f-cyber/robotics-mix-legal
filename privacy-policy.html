@@ -126,7 +126,7 @@
         <div>
           <div class="brand">ROBOTICS MIX · LEGAL DOCUMENTATION</div>
           <h1 id="page-title">プライバシーポリシー / Privacy Policy</h1>
-          <div class="meta" id="page-meta">最終更新日 / Last Updated: 2026-12-18 &nbsp;|&nbsp; 運営者 / Operator: Robotics Mix Studio</div>
+          <div class="meta" id="page-meta">最終更新日 / Last Updated: 2026-12-22 &nbsp;|&nbsp; 運営者 / Operator: Robotics Mix Studio</div>
         </div>
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button type="button" class="lang-btn active" id="btn-ja" onclick="setLang('ja')">日本語</button>
@@ -150,8 +150,8 @@
           <li><strong>アカウント・認証情報:</strong> Firebase Authentication による匿名 UID・認証トークン（将来 Steam 認証連携を有効化した場合は SteamID64 およびセッションチケット）、任意設定のコールサイン、パイロット外見、選択ボイス。</li>
           <li><strong>ゲームプレイ・ソーシャル情報:</strong> ガレージ資産（所持機体・武装・GP・RP・階級・戦績）、戦況マップ貢献データ、軍令投票、フレンド・小隊・部隊情報、ロビー／ルームチャットおよびクイック通信ログ。</li>
           <li><strong>通信・セキュリティ・不正対策ログ:</strong> 接続元 IP アドレス、接続時刻、クライアントバージョン、データ整合性ハッシュ（<code>baseDataSha256</code>）、リアルタイム戦闘入力・署名付きマッチレシート、改ざん・不正検知ログ。</li>
-          <li><strong>任意アンケート情報:</strong> ゲーム内シーズンアンケートや外部テストフォームへ任意送信された評価値・コメント（URL 除去済み）・特典コード発行／引換履歴。</li>
-          <li><strong>端末内ローカル保存:</strong> 設定ファイル（<code>user://user_settings.json</code>）および認証セッションファイル（<code>user://firebase_auth_session.json</code>）。</li>
+          <li><strong>任意アンケート情報:</strong> ゲーム内シーズンアンケートや外部テストフォームへ任意送信された評価値・コメント（URL 除去済み）・特典コード発行／引換履歴、および回答時の進行メタデータ（<code>rankCode</code>・<code>sortiesCompleted</code>・<code>seasonNumber</code>・<code>currentDay</code>）。</li>
+          <li><strong>端末内ローカル保存:</strong> 設定ファイル（<code>user://user_settings.json</code>）、ログイン設定ファイル（コールサイン・選択ch・ボイスID：<code>user://client_login_prefs.json</code>）、および認証セッションファイル（<code>user://firebase_auth_session.json</code>）。</li>
         </ul>
         <p>本ゲーム内では氏名・住所・電話番号・決済カード情報を収集しません（決済情報は Steam または itch.io 等の各プラットフォームが管理します）。</p>
       </section>
@@ -212,8 +212,8 @@
           <li><strong>Account &amp; Authentication Identifiers:</strong> Anonymous UID and tokens issued via Firebase Authentication (and, when Steam integration is enabled, SteamID64 and Steam session tickets), player-chosen callsign, pilot avatar settings, and voice selection.</li>
           <li><strong>Gameplay &amp; Social Data:</strong> Garage progression (mechs, weapons, GP, RP, rank, statistics), war-map contributions, commander votes, friends, squads, clans, and in-game chat/quick-comm logs.</li>
           <li><strong>Network, Security &amp; Anti-Cheat Logs:</strong> IP address, connection timestamps, client version, client data integrity hash (<code>baseDataSha256</code>), real-time battle inputs, signed match receipts, and anti-tamper/enforcement logs.</li>
-          <li><strong>Optional Survey &amp; Feedback Data:</strong> Ratings, optional comments (URLs automatically stripped), and reward-code claim records voluntarily submitted via the in-game survey or external playtest forms.</li>
-          <li><strong>Local Device Storage:</strong> Local preferences (<code>user://user_settings.json</code>) and local auth session files (<code>user://firebase_auth_session.json</code>).</li>
+          <li><strong>Optional Survey &amp; Feedback Data:</strong> Ratings, optional comments (URLs automatically stripped), reward-code claim records, and associated progression metadata (<code>rankCode</code>, <code>sortiesCompleted</code>, <code>seasonNumber</code>, <code>currentDay</code>) voluntarily submitted via the in-game survey or external playtest forms.</li>
+          <li><strong>Local Device Storage:</strong> Local preferences (<code>user://user_settings.json</code>), login preferences (<code>user://client_login_prefs.json</code>: callsign, selected channel, voice ID), and local auth session files (<code>user://firebase_auth_session.json</code>).</li>
         </ul>
         <p>We do not collect real names, postal addresses, phone numbers, or payment card information inside the Game. Purchases are processed solely by Steam or itch.io.</p>
       </section>
